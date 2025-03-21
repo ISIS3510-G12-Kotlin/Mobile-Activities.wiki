@@ -2,15 +2,18 @@
 
 ## Type 2 – Direct User Experience Improvement
 - What are the most consulted university events within the application? 
+
 Rationale:
 By tracking which events are most frequently viewed, we can improve content personalization and recommendations. This data can help university departments optimize event promotion and scheduling, ensuring higher attendance and relevance. It also supports better user engagement by surfacing trending or popular activities directly on the app's home screen.
 
 - Which campus locations are searched for most frequently in the navigation feature?
+
 Rationale:
 Identifying the most searched locations enables the app to offer faster shortcuts or suggest those destinations upfront. It also helps inform the university of which buildings may require better signage or support services. Moreover, heatmaps of popular locations can help improve campus planning and accessibility.
 
 
 ## Type 3 – Features Analysis
 - Which campus zones exhibit the highest engagement with specific application features (e.g., navigation, event calendar), and how do usage patterns differ across these zones?
+
 Rationale:
 Understanding where students use certain features most helps tailor the app experience based on location (e.g., show event notifications near auditoriums or offer real-time directions around the parking lot). It also supports infrastructure decisions, such as where to place information screens, QR codes, or app usage prompts. Furthermore, recognizing differences in usage across zones can inform feature updates or enhancements aligned with real-life behavior patterns.
