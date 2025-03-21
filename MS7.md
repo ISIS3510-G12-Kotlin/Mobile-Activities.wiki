@@ -1,0 +1,1 @@
+https://github.com/ISIS3510-G12/Mobile-Activities/wiki/MS7
