@@ -56,7 +56,58 @@ This provides an interactive interface for location data analysis.
 
 ![image](https://github.com/user-attachments/assets/36a4ee3c-56b6-4ba2-8489-75409533e5b9)
 
-# Archq Di
+# Architectural Design - ExplorAndes (Frontend)
+
+## 1. Overview
+The **ExplorAndes** application follows the **MVVM (Model-View-ViewModel) architecture**, ensuring a clear separation of concerns, modularity, and testability. The frontend is developed using **Jetpack Compose**, integrating **sensor-based context awareness, authentication, external services, and navigation features**.
+
+---
+
+## 2. Architectural Components
+
+### 2.1. Model (Data Layer)
+- Represents the **data and business logic** of the application.
+- Includes repositories that interact with **APIs, databases, and local storage**.
+- Manages **state persistence and caching**.
+
+### 2.2. ViewModel (Logic Layer)
+- Acts as a **bridge between the View and Model**.
+- Exposes data to UI components through **StateFlow / LiveData**.
+- Handles **user interactions, data transformations, and business rules**.
+
+### 2.3. View (UI Layer)
+- Composed of **Jetpack Compose UI elements**.
+- Observes **ViewModel’s state** and updates dynamically.
+- Implements **navigation and user interaction handling**.
+
+---
+
+## 3. Functional Requirements
+
+### 3.1. Context Awareness
+- Uses **light sensors** to adjust screen brightness.
+- Can integrate **location-based services** for navigation enhancements.
+
+### 3.2. Authentication
+- Supports **user login** with credential validation.
+- Manages **session persistence** for seamless access.
+
+### 3.3. External Services Integration
+- Connects to **backend APIs** for data synchronization.
+- Retrieves **telemetry and analytics data** for user insights.
+
+### 3.4. Navigation & UI Flow
+- Implements a **splash screen** with a timed transition.
+- Supports **navigation between login and main app screens**.
+- Provides **an interactive campus map** for guidance.
+
+---
+
+## 4. Architectural Diagram
+
+![MVVM Architecture Diagram](link-to-architecture-image)
+
+---
 
 # List of Implemented Features
 - User Authentication
