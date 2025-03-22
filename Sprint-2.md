@@ -187,4 +187,4 @@ This feature ensures **better usability** and **power efficiency** while using t
 
 
 # Ethics Component
-[Ethics Component] (https://www.youtube.com/watch?v=ROkTIAbSdOM)
+[Ethics Component](https://www.youtube.com/watch?v=ROkTIAbSdOM)
