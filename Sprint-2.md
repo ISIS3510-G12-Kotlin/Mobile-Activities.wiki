@@ -109,6 +109,57 @@ The **ExplorAndes** application follows the **MVVM (Model-View-ViewModel) archit
 
 ---
 
+# Architectural Design - ExplorAndes (Backend)
+
+## 1. Overview  
+The **ExplorAndes** backend follows an **MVC (Model-View-Controller)** architecture using **Spring Boot in Kotlin**. It handles authentication, user management, navigation, and data analytics, providing **REST endpoints** for frontend interaction.
+
+## 2. Architectural Components  
+
+### 2.1. Controllers (Presentation Layer)  
+- Defines the **endpoints** exposed to the frontend.  
+- Handles authentication (`AuthController`) and user management (`UserController`).  
+- Processes requests and responses in **JSON**.  
+
+### 2.2. Services (Business Logic Layer)  
+- Implements business logic and validation.  
+- Manages authentication (`AuthService`), token generation (`JwtUtil`), and CRUD operations for users (`UserService`).  
+- Interacts with the persistence layer.  
+
+### 2.3. Models (Data Layer)  
+- Defines data entities such as `User` and `AuthRequest`.  
+- Represents the database structure.  
+- Uses **Spring Data JPA** for persistence in **Cloud SQL (PostgreSQL)**.  
+
+### 2.4. Security Layer  
+- Manages authentication with **JWT** (`JwtUtil`).  
+- Protects endpoints by validating tokens.  
+
+### 2.5. Database & Persistence  
+- Stores data in **Cloud SQL (PostgreSQL)**.  
+- Uses **Spring Data JPA** for query management.  
+- Implements caching with **Redis** for optimization.  
+
+## 3. Functional Requirements  
+
+### 3.1. Authentication  
+- Validates credentials with `AuthService`.  
+- Generates and validates **JWT** for secure sessions.  
+
+### 3.2. User Management  
+- Supports user creation, updates, and deletion (`UserService`).  
+- Manages roles and permissions.  
+
+### 3.3. External Services Integration  
+- Interacts with the frontend via **REST APIs**.  
+- Connects to external systems for analytics and telemetry.  
+
+### 3.4. Navigation & Data Analytics  
+- Stores user events and search queries for analysis.  
+- Enables the generation of usage reports.  
+
+---
+
 # List of Implemented Features
 - User Authentication
 - Brightness adjustment depending on environment 
