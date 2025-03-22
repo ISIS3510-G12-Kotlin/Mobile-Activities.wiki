@@ -105,7 +105,7 @@ The **ExplorAndes** application follows the **MVVM (Model-View-ViewModel) archit
 
 ## 4. Architectural Diagram
 
-![MVVM Architecture Diagram](link-to-architecture-image)
+![image](https://github.com/user-attachments/assets/7986fa21-1365-4749-8a80-c1f7ae01018d)
 
 ---
 
