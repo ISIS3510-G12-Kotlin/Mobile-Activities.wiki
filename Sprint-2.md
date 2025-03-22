@@ -52,6 +52,10 @@ Finally, the transformed data is presented in a visual dashboard with metrics su
 
 This provides an interactive interface for location data analysis.  
 
+## Diagram of the Pipeline
+
+![image](https://github.com/user-attachments/assets/36a4ee3c-56b6-4ba2-8489-75409533e5b9)
+
 # Archq Di
 
 # List of Implemented Features
