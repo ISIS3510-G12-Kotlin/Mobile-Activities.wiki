@@ -165,6 +165,22 @@ The **ExplorAndes** backend follows an **MVC (Model-View-Controller)** architect
 ---
 
 # List of Implemented Features
-- User Authentication
-- Brightness adjustment depending on environment 
-- Navigation map for users
+
+## 1. Interactive Campus Map
+The **ExplorAndes** app provides an **interactive map** that helps users navigate the **Universidad de los Andes** campus. This feature includes:
+- **Dynamic Navigation**: Users can search for locations and receive route suggestions.
+
+---
+
+## 2. Client Authentication
+A **secure authentication system** is implemented using **JWT tokens**, ensuring safe access to the application. The authentication process includes:
+- **User Login & Session Management**: Users authenticate with their credentials, and a session token is issued.
+
+---
+
+## 3. Automatic Screen Brightness Adjustment
+The application adapts the **screen brightness** based on the **ambient light** detected by the device’s **light sensor**, improving user experience in different lighting conditions:
+- **Low Light → Increased Brightness**: Enhances visibility in dark environments.
+- **Bright Light → Reduced Brightness**: Saves battery by reducing screen brightness in well-lit areas.
+
+This feature ensures **better usability** and **power efficiency** while using the app in different environments.
