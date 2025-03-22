@@ -52,3 +52,6 @@ Finally, the transformed data is presented in a visual dashboard with metrics su
 
 This provides an interactive interface for location data analysis.  
 
+# Archq Di
+
+# List of Implemented Features
