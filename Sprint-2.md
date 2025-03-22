@@ -156,7 +156,11 @@ The **ExplorAndes** backend follows an **MVC (Model-View-Controller)** architect
 
 ### 3.4. Navigation & Data Analytics  
 - Stores user events and search queries for analysis.  
-- Enables the generation of usage reports.  
+- Enables the generation of usage reports. 
+
+## Architectural Diagram
+
+![image](https://github.com/user-attachments/assets/c844ed31-3053-4d74-8047-abdaa68d61ed) 
 
 ---
 
