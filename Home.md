@@ -1,5 +1,4 @@
-# [Link to the last repository with MS and Sprint information!
-](https://github.com/ISIS3510-G12/Mobile-Activities/wiki#isis3510---g12)
+# [Link to the last repository with MS and Sprint information!](https://github.com/ISIS3510-G12/Mobile-Activities/wiki#isis3510---g12)
 
 
 # [Sprint2](https://github.com/ISIS3510-G12-Kotlin/Mobile-Activities/wiki/Sprint-2)
