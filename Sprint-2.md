@@ -184,3 +184,7 @@ The application adapts the **screen brightness** based on the **ambient light** 
 - **Bright Light → Reduced Brightness**: Saves battery by reducing screen brightness in well-lit areas.
 
 This feature ensures **better usability** and **power efficiency** while using the app in different environments.
+
+
+# Ethics Component
+[Ethics Component] (https://www.youtube.com/watch?v=ROkTIAbSdOM)
