@@ -59,3 +59,6 @@ This provides an interactive interface for location data analysis.
 # Archq Di
 
 # List of Implemented Features
+- User Authentication
+- Brightness adjustment depending on environment 
+- Navigation map for users
