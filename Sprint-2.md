@@ -168,7 +168,7 @@ The **ExplorAndes** backend follows an **MVC (Model-View-Controller)** architect
 
 ## 1. Interactive Campus Map
 The **ExplorAndes** app provides an **interactive map** that helps users navigate the **Universidad de los Andes** campus. This feature includes:
-- **Dynamic Navigation**: Users can search for locations and receive route suggestions.
+- **Dynamic Navigation**: added map feature to locate places.
 
 ---
 
