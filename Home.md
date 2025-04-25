@@ -2,3 +2,5 @@
 
 
 # [Sprint2](https://github.com/ISIS3510-G12-Kotlin/Mobile-Activities/wiki/Sprint-2)
+
+# [Sprint3](https://github.com/ISIS3510-G12-Kotlin/Mobile-Activities/wiki/Sprint-3)
