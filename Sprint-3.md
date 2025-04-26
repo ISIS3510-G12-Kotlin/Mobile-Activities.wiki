@@ -125,9 +125,9 @@ We designed the ExplorAndes app to handle real-world connectivity limitations th
 
 # Item 9 (Functionalities & Design details List)
 ## a. All Features List
-- Interactive Campus Map: The **ExplorAndes** app provides an **interactive map** that helps users navigate the **Universidad de los Andes** campus. 
-- Client Authentication: A **secure authentication system** is implemented using **JWT tokens**, ensuring safe access to the application. 
-- Automatic Screen Brightness Adjustment: The application adapts the **screen brightness** based on the **ambient light** detected by the device’s 
+- **Interactive Campus Map:** The ExplorAndes app provides an interactive map that helps users navigate the Universidad de los Andes campus. 
+- **Client Authentication:** A secure authentication system is implemented using JWT tokens, ensuring safe access to the application. 
+- **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
 
 
 # Ethics Component
