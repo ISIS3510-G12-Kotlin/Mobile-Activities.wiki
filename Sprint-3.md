@@ -124,14 +124,10 @@ We designed the ExplorAndes app to handle real-world connectivity limitations th
   Analyzing user-reported issues (through in-app feedback, support tickets, or crash logs) uncovers the most common pain points in the navigation experience. This qualitative data complements telemetry metrics by revealing usability gaps—such as confusing UI flows, map rendering glitches, or inaccurate floor transitions—that raw failure rates won’t show. Prioritizing fixes based on frequency of user reports maximizes impact on user satisfaction and retention.
 
 # Item 9 (Functionalities & Design details List)
-## 1. Interactive Campus Map
-The **ExplorAndes** app provides an **interactive map** that helps users navigate the **Universidad de los Andes** campus. 
-
-## 2. Client Authentication
-A **secure authentication system** is implemented using **JWT tokens**, ensuring safe access to the application. 
-
-## 3. Automatic Screen Brightness Adjustment
-The application adapts the **screen brightness** based on the **ambient light** detected by the device’s **light sensor**, improving user experience in different lighting conditions.
+## a. All Features List
+### 1. Interactive Campus Map: The **ExplorAndes** app provides an **interactive map** that helps users navigate the **Universidad de los Andes** campus. 
+### 2. Client Authentication: A **secure authentication system** is implemented using **JWT tokens**, ensuring safe access to the application. 
+### 3. Automatic Screen Brightness Adjustment: The application adapts the **screen brightness** based on the **ambient light** detected by the device’s **light sensor**, improving user experience in different lighting conditions.
 
 
 # Ethics Component
