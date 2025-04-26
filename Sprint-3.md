@@ -138,6 +138,14 @@ We designed the ExplorAndes app to handle real-world connectivity limitations th
 - We persist the authentication token and user info using `SharedPreferences`. If the app restarts without connectivity, the user session is still restored locally.
 - Cache events locally after first fetch. If user loses internet, the app will still show a usable event list.
 
+## d. Local Strategy Strategies
+- Cache-based local storage strategy to optimize image loading and resource usage. It uses disk cache (DiskCacheStrategy.ALL) to store all image versions locally, allowing offline access. The in-memory cache is automatically managed by Glide using a LRU (Least Recently Used) mechanism that allows fast retrieval during the session.
+
+## e. Multi Threading Strategies
+- Parallel Data Loading Implementation to optimize performance and reduce loading times. This approach leverages Kotlin Coroutines to fetch multiple data sources concurrently rather than sequentially, significantly improving the user experience by reducing wait times when navigating to data-heavy screens.
+
+## f. Caching Strategies
+- Image Caching Strategy for Offline Functionality
 
 # Ethics Component
 [Ethics Component](https://youtu.be/Ldk1ABCKS6c)
