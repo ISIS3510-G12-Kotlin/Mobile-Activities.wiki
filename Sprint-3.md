@@ -129,6 +129,15 @@ We designed the ExplorAndes app to handle real-world connectivity limitations th
 - **Client Authentication:** A secure authentication system is implemented using JWT tokens, ensuring safe access to the application. 
 - **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
 
+## b. BQs Sprint 3
+- What is the failure rate of the navigation system across different device types and operating systems?
+- What is the average recovery time when a navigation error occurs?
+- Which navigation difficulties or problems with current features do users report most frequently?
+
+## c. Eventual Connectivity Strategies
+- We persist the authentication token and user info using `SharedPreferences`. If the app restarts without connectivity, the user session is still restored locally.
+- Cache events locally after first fetch. If user loses internet, the app will still show a usable event list.
+
 
 # Ethics Component
 [Ethics Component](https://youtu.be/Ldk1ABCKS6c)
