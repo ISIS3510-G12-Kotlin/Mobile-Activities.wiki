@@ -1,6 +1,6 @@
-## Point 2 (solutions with eventual connectivity strategies)
+# Item 2 (solutions with eventual connectivity strategies)
 
-# Eventual Connectivity Design
+## Eventual Connectivity Design
 
 In Sprint 3, we designed mechanisms to handle eventual connectivity scenarios, ensuring that the user experience remains fluid even when network conditions are unreliable or temporarily unavailable. Below, we describe our strategy and rationale for managing offline-first or poor-connectivity use cases in the ExplorAndes app.
 
@@ -104,6 +104,8 @@ OkHttpClient.Builder()
 ## Conclusion
 
 We designed the ExplorAndes app to handle real-world connectivity limitations through local session persistence, resilient networking, and plans for caching and sync. This ensures the app remains usable, informative and consistent even when connectivity is lost, providing a solid offline-aware foundation.
+
+# Item 3 ( Business Questions BQ)
 
 # Ethics Component
 [Ethics Component](https://youtu.be/Ldk1ABCKS6c)
