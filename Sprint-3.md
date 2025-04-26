@@ -105,7 +105,24 @@ OkHttpClient.Builder()
 
 We designed the ExplorAndes app to handle real-world connectivity limitations through local session persistence, resilient networking, and plans for caching and sync. This ensures the app remains usable, informative and consistent even when connectivity is lost, providing a solid offline-aware foundation.
 
-# Item 3 ( Business Questions BQ)
+# Item 3 (Business Questions BQ)
+## Type 1 – App’s Telemetry
+- **What is the failure rate of the navigation system across different device types and operating systems?**
+
+  **Rationale:**  
+  Measuring failure rate by device type and OS highlights platform-specific stability issues. This enables the development team to prioritize bug fixes for the most problematic combinations, improving overall reliability. It also informs QA testing strategies (e.g., adding more test coverage on high-failure configurations) and supports product decisions such as dropping support for outdated OS versions with disproportionately high error rates.
+
+- **What is the average recovery time when a navigation error occurs?**
+
+  **Rationale:**  
+  Tracking how long it takes for the app to recover from a navigation error (for example by rerouting or restarting the feature) provides a direct measure of user impact. Faster recovery times correlate with smoother experiences and lower abandonment. By benchmarking recovery across versions, teams can assess whether recent code changes improve resilience, and set performance SLAs to maintain a responsive user journey.
+
+## Type 2 – Direct user experience improvement
+- **Which navigation difficulties or problems with current features do users report most frequently?**
+
+  **Rationale:**  
+  Analyzing user-reported issues (through in-app feedback, support tickets, or crash logs) uncovers the most common pain points in the navigation experience. This qualitative data complements telemetry metrics by revealing usability gaps—such as confusing UI flows, map rendering glitches, or inaccurate floor transitions—that raw failure rates won’t show. Prioritizing fixes based on frequency of user reports maximizes impact on user satisfaction and retention.
+
 
 # Ethics Component
 [Ethics Component](https://youtu.be/Ldk1ABCKS6c)
