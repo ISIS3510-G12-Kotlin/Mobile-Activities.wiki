@@ -106,4 +106,4 @@ OkHttpClient.Builder()
 We designed the ExplorAndes app to handle real-world connectivity limitations through local session persistence, resilient networking, and plans for caching and sync. This ensures the app remains usable, informative and consistent even when connectivity is lost, providing a solid offline-aware foundation.
 
 # Ethics Component
-[Ethics Component](https://www.youtube.com/watch?v=ROkTIAbSdOM)
+[Ethics Component](https://youtu.be/Ldk1ABCKS6c)
