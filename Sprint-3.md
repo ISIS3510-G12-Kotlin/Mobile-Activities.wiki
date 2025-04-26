@@ -21,7 +21,7 @@ We identified and addressed the following **eventual connectivity** scenarios in
 
 ## Design Decisions
 
-### 1. Session Token Persistence
+### a. Session Token Persistence
 
 - **Component**: `SessionManager.kt`
 - We persist the authentication token and user info using `SharedPreferences`.
@@ -34,7 +34,7 @@ sessionManager.getUserId()
 
 ---
 
-### 2. Retrofit Resilience
+### b. Retrofit Resilience
 
 - **Component**: `ApiClient.kt`
 - We configure `OkHttpClient` with `retryOnConnectionFailure(true)` and appropriate timeouts:
@@ -52,7 +52,7 @@ OkHttpClient.Builder()
 
 ---
 
-### 3. Event Caching with Room (Planned)
+### c. Event Caching with Room (Planned)
 
 - **Component**: Planned `EventDao` + Room database
 - **Planned enhancement**: Cache events locally after first fetch.
@@ -61,7 +61,7 @@ OkHttpClient.Builder()
 
 ---
 
-### 4. UI Feedback for Connectivity
+### d. UI Feedback for Connectivity
 
 - **Component**: Will use `ConnectivityManager` + UI logic
 - **Behavior**:
