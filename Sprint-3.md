@@ -71,7 +71,7 @@ OkHttpClient.Builder()
 
 ---
 
-### 5. App Behavior Summary
+## App Behavior Summary
 
 | Scenario | App Behavior |
 |----------|--------------|
@@ -82,7 +82,7 @@ OkHttpClient.Builder()
 
 ---
 
-### 6. Future Enhancements
+## Future Enhancements
 
 | Feature | Description |
 |--------|-------------|
@@ -92,7 +92,7 @@ OkHttpClient.Builder()
 
 ---
 
-### 7. Why This Approach?
+## Why This Approach?
 
 - **User-centric**: avoids dead screens or crashes due to network failure.
 - **Progressive**: allows for graceful degradation based on connectivity state.
@@ -101,7 +101,7 @@ OkHttpClient.Builder()
 
 ---
 
-### 8. Conclusion
+## Conclusion
 
 We designed the ExplorAndes app to handle real-world connectivity limitations through local session persistence, resilient networking, and plans for caching and sync. This ensures the app remains usable, informative and consistent even when connectivity is lost, providing a solid offline-aware foundation.
 
