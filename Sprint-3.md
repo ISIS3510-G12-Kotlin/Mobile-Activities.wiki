@@ -123,6 +123,7 @@ We designed the ExplorAndes app to handle real-world connectivity limitations th
   **Rationale:**  
   Analyzing user-reported issues (through in-app feedback, support tickets, or crash logs) uncovers the most common pain points in the navigation experience. This qualitative data complements telemetry metrics by revealing usability gaps—such as confusing UI flows, map rendering glitches, or inaccurate floor transitions—that raw failure rates won’t show. Prioritizing fixes based on frequency of user reports maximizes impact on user satisfaction and retention.
 
+# Item 9 (Functionalities List)
 
 # Ethics Component
 [Ethics Component](https://youtu.be/Ldk1ABCKS6c)
