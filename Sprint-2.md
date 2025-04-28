@@ -11,6 +11,12 @@ By tracking which events are most frequently viewed, we can improve content pers
 Rationale:
 Identifying the most searched locations enables the app to offer faster shortcuts or suggest those destinations upfront. It also helps inform the university of which buildings may require better signage or support services. Moreover, heatmaps of popular locations can help improve campus planning and accessibility.
 
+- What is the overall usage frequency of event and building information in the application?
+
+Rationale:
+Understanding how often users interact with events and building information allows us to prioritize the content and features that are most valuable to them.
+This insight helps improve the app’s user experience by optimizing layouts, highlighting popular sections, and ensuring that key university services and activities are more visible and accessible.
+Additionally, it supports future enhancements such as smarter search suggestions, customized home screens, and more intuitive navigation flows.
 
 ## Type 3 – Features Analysis
 - Which campus zones exhibit the highest engagement with specific application features (e.g., navigation, event calendar), and how do usage patterns differ across these zones?
