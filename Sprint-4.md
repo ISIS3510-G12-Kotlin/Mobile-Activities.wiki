@@ -94,9 +94,9 @@ Sprint 3
 - Which navigation difficulties or problems with current features do users report most frequently?
 
 Sprint 4
-- What is the failure rate of the navigation system across different device types and operating systems?
-- What is the average recovery time when a navigation error occurs?
-- Which navigation difficulties or problems with current features do users report most frequently?
+- Which types of events (academic, cultural, sports, social) have the lowest acceptance rates?
+- Which campus zones exhibit the highest engagement with specific application features (e.g., navigation, event calendar), and how do usage patterns differ across these zones?
+- How does the engagement rate of the event calendar feature compare across different student demographics? (Type 2 and Type 3)
 
 ## c. Eventual Connectivity Strategies
 - We persist the authentication token and user info using `SharedPreferences`. If the app restarts without connectivity, the user session is still restored locally.
