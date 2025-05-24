@@ -240,7 +240,6 @@ Our app implements comprehensive offline-first strategies to ensure seamless fun
 - **User Feedback**: Clear visual indicators and toast messages inform users about offline status and cached data usage
 - **Retry Mechanisms**: Automatic retry logic with exponential backoff for failed network operations
 
----
 
 ## d. Local Storage Strategies
 
@@ -256,7 +255,6 @@ Our app implements comprehensive offline-first strategies to ensure seamless fun
 - **ArrayMap Utilization**: In-memory caching uses `ArrayMap` for memory-efficient storage of frequently accessed user data
 - **LRU Cache Implementation**: Least Recently Used caching strategy for optimal memory usage and performance
 
----
 
 ## e. Multi-Threading Strategies
 
@@ -271,8 +269,6 @@ Our app implements comprehensive offline-first strategies to ensure seamless fun
 ### **Search Optimization**
 - **Debounced Search**: Search operations include 300ms delays to prevent excessive API calls during real-time typing
 - **Thread-Safe Operations**: All data filtering and search operations are performed on background threads with thread-safe data structures
-
----
 
 ## f. Caching Strategies
 
