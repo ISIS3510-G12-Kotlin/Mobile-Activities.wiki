@@ -75,6 +75,9 @@ Optimized by checking if the value had actually changed before calling setText.
 | CPU (UI) | Redundant setText and visibility calls      | Conditional updates only when changed              | Less main thread usage      |
 
 # 5. Views Implemented
+- **Events Overview:** This view provides detailed information about each event happening on campus, including the time, location, organizer, and a brief description. Students can also see whether the event is ongoing or upcoming and have the option to add it to their calendar or set a reminder
+-**Smart Search:** This feature enables students to quickly search for buildings, rooms, and campus events using keywords, filters (e.g., date, category, location), and suggestions. 
+-**Favorites:** Students can save events or frequently visited buildings to a personalized favorites list for quick access later. This view allows users to manage and revisit bookmarked items, helping them keep track of events they’re interested in or locations they visit often.
 
 # 7. Functionalities & Design details List
 ## a. All Features List
@@ -86,9 +89,10 @@ Sprint 3
 - **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
 
 Sprint 4
-- 
--
--
+- Supports filtering by date, category, and location to refine results.
+- Shows comprehensive information for each campus event, including title, description, time, location, and organizer.
+- Allow to save a history of events clicked by the user.
+- Lets students save events or campus locations to a favorites list for easy access.
 
 ## b. BQs 
 Sprint 2
