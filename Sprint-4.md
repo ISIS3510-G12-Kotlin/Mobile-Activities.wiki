@@ -235,7 +235,7 @@ Sprint 4
 - Parallel Data Loading Implementation to optimize performance and reduce loading times. This approach leverages Kotlin Coroutines to fetch multiple data sources concurrently rather than sequentially, significantly improving the user experience by reducing wait times when navigating to data-heavy screens.
 
 ## f. Caching Strategies
-- Image Caching Strategy for Offline Functionality, a robust image caching strategy to ensure that users can view event and building images even when they have no internet connection.
+- Image Caching Strategy for Offline Functionality, a robust image caching strategy to ensure that users can view events and building images even when they have no internet connection, also with information of the actual user to persist his info on next session even without internet.
 
 # Ethics Component
 [Ethics Component](https://youtu.be/4-dtlj9SdVs)
