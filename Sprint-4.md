@@ -49,7 +49,6 @@ Our implemented business questions directly support value creation:
 #### 1. Local Business Partnerships
 - Data shows high-traffic campus locations
 - Event analytics demonstrate student engagement patterns
-- Targeted advertising opportunities based on navigation behavior
 
 #### 2. University Administration Insights
 - Usage patterns inform campus planning decisions
@@ -59,7 +58,6 @@ Our implemented business questions directly support value creation:
 ### Data-Driven Revenue Justification
 - **Location Analytics**: High-traffic areas identified through navigation data create valuable advertising inventory
 - **Event Engagement**: Analytics on event types and attendance support premium partnership pricing
-- **User Behavior Insights**: Anonymous usage patterns provide valuable market research data
 
 ---
 
@@ -71,7 +69,6 @@ Our implemented business questions directly support value creation:
 - **Battery Life Extension**: Micro-optimizations contribute to device sustainability
 
 ### User Engagement Metrics
-- **Feature Adoption**: Multi-threading implementation improves user retention
 - **Accessibility Impact**: Brightness adjustment and offline features expand user base
 - **Personalization Effectiveness**: Favorites and history features increase app engagement
 
