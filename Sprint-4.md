@@ -282,7 +282,7 @@ Our app implements comprehensive offline-first strategies to ensure seamless fun
 
 ### **Image Caching System**
 - **Multi-Level Caching**: Implements both memory and disk caching using Glide's comprehensive caching system
-  - **Memory Cache**: LRU-based in-memory cache for instant image retrieval during active sessions
+- **Memory Cache**: LRU-based in-memory cache for instant image retrieval during active sessions
 - **Offline Image Access**: Users can view event and building images even without internet connectivity
 
 ### **Data Caching Architecture**
