@@ -82,7 +82,18 @@ Optimized by checking if the value had actually changed before calling setText.
 - **Client Authentication:** A secure authentication system is implemented using JWT tokens, ensuring safe access to the application. 
 - **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
 
-## b. BQs Sprint 3
+## b. BQs 
+Sprint 2
+- What is the failure rate of the navigation system across different device types and operating systems?
+- What is the average recovery time when a navigation error occurs?
+- Which navigation difficulties or problems with current features do users report most frequently?
+
+Sprint 3
+- What is the failure rate of the navigation system across different device types and operating systems?
+- What is the average recovery time when a navigation error occurs?
+- Which navigation difficulties or problems with current features do users report most frequently?
+
+Sprint 4
 - What is the failure rate of the navigation system across different device types and operating systems?
 - What is the average recovery time when a navigation error occurs?
 - Which navigation difficulties or problems with current features do users report most frequently?
