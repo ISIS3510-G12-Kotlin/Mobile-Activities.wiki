@@ -73,3 +73,7 @@ Optimized by checking if the value had actually changed before calling setText.
 |----------|---------------------------------------------|----------------------------------------------------|-----------------------------|
 | Memory   | Frequent Glide reloads, high retained size  | Cached images in memory and disk                   | Less memory used, faster scroll |
 | CPU (UI) | Redundant setText and visibility calls      | Conditional updates only when changed              | Less main thread usage      |
+
+# 5. Views Implemented
+
+
