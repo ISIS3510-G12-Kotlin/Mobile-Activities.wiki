@@ -203,7 +203,7 @@ Sprint 3
 - **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
 
 Sprint 4
-- **Filtering:** Supports filtering by date, category, and location to refine results.
+- **Filtering:** Supports filtering by category, and location to refine results.
 - **Event Detail:** Shows comprehensive information for each campus event, including title, description, time, location, and organizer.
 - **History of events:** Allow to save a history of events clicked by the user.
 - **Favorites:** Lets students save events or campus locations to a favorites list for easy access.
@@ -233,11 +233,10 @@ Our app implements comprehensive offline-first strategies to ensure seamless fun
 - **Local Session Restoration**: If the app launches offline, the user session is automatically restored from local storage, maintaining user state and preferences
 
 ### **Data Synchronization**
-- **Event Caching**: Events are cached locally after the first successful fetch from the API. When users lose internet connectivity, the app displays the most recently cached event list, ensuring core functionality remains available
+- **Event Caching**: Events are cached locally after the first successful fetch from the API. When users lose internet connectivity, the app displays the most recently cached event list.
 - **Background Sync**: When connectivity is restored, the app automatically synchronizes cached data with the server to ensure data freshness
 
 ### **Graceful Degradation**
-- **Connectivity Detection**: Real-time network monitoring using `ConnectivityHelper` provides immediate feedback about connection status
 - **User Feedback**: Clear visual indicators and toast messages inform users about offline status and cached data usage
 - **Retry Mechanisms**: Automatic retry logic with exponential backoff for failed network operations
 
@@ -266,10 +265,7 @@ Our app implements comprehensive offline-first strategies to ensure seamless fun
 - **Parallel Data Fetching**: Multiple data sources (buildings, events, user data) are loaded concurrently using coroutine dispatchers, reducing total loading time by up to 60%
 
 ### **Background Processing**
-- **Dispatcher Optimization**: 
-  - `Dispatchers.IO` for network operations and file I/O
-  - `Dispatchers.Default` for CPU-intensive operations
-  - `Dispatchers.Main` for UI updates
+- **Dispatcher Optimization**: `Dispatchers.IO` for network operations and file I/O and `Dispatchers.Main` for UI updates
 - **Job Management**: Proper coroutine job cancellation prevents memory leaks and unnecessary background operations
 
 ### **Search Optimization**
@@ -286,7 +282,6 @@ Our app implements comprehensive offline-first strategies to ensure seamless fun
 - **Offline Image Access**: Users can view event and building images even without internet connectivity
 
 ### **Data Caching Architecture**
-- **Recent Searches Cache**: Last 10 search queries are cached using `UserDataCache` for quick access and search suggestions
 - **Building Data Cache**: Frequently accessed building information is cached in memory to reduce API calls
 - **Event Cache**: Events are stored locally using Room database for offline access and faster loading
 
