@@ -1,4 +1,4 @@
-#2. Value Proposition
+# 2. Value Proposition
 
 # 3. Micro-Optimizations in ExplorAndes App
 
