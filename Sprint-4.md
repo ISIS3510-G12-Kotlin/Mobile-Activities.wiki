@@ -78,9 +78,17 @@ Optimized by checking if the value had actually changed before calling setText.
 
 # 7. Functionalities & Design details List
 ## a. All Features List
+Sprint 2
+
+Sprint 3
 - **Interactive Campus Map:** The ExplorAndes app provides an interactive map that helps users navigate the Universidad de los Andes campus. 
 - **Client Authentication:** A secure authentication system is implemented using JWT tokens, ensuring safe access to the application. 
 - **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
+
+Sprint 4
+- 
+-
+-
 
 ## b. BQs 
 Sprint 2
