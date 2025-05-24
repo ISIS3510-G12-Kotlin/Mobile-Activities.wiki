@@ -76,4 +76,29 @@ Optimized by checking if the value had actually changed before calling setText.
 
 # 5. Views Implemented
 
+# 7 Functionalities & Design details List
+## a. All Features List
+- **Interactive Campus Map:** The ExplorAndes app provides an interactive map that helps users navigate the Universidad de los Andes campus. 
+- **Client Authentication:** A secure authentication system is implemented using JWT tokens, ensuring safe access to the application. 
+- **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
 
+## b. BQs Sprint 3
+- What is the failure rate of the navigation system across different device types and operating systems?
+- What is the average recovery time when a navigation error occurs?
+- Which navigation difficulties or problems with current features do users report most frequently?
+
+## c. Eventual Connectivity Strategies
+- We persist the authentication token and user info using `SharedPreferences`. If the app restarts without connectivity, the user session is still restored locally.
+- Cache events locally after first fetch. If user loses internet, the app will still show a usable event list.
+
+## d. Local Strategy Strategies
+- Cache-based local storage strategy to optimize image loading and resource usage. It uses disk cache (DiskCacheStrategy.ALL) to store all image versions locally, allowing offline access. The in-memory cache is automatically managed by Glide using a LRU (Least Recently Used) mechanism that allows fast retrieval during the session.
+
+## e. Multi Threading Strategies
+- Parallel Data Loading Implementation to optimize performance and reduce loading times. This approach leverages Kotlin Coroutines to fetch multiple data sources concurrently rather than sequentially, significantly improving the user experience by reducing wait times when navigating to data-heavy screens.
+
+## f. Caching Strategies
+- Image Caching Strategy for Offline Functionality, a robust image caching strategy to ensure that users can view event and building images even when they have no internet connection.
+
+# Ethics Component
+[Ethics Component](https://youtu.be/Ldk1ABCKS6c)
