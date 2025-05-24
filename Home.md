@@ -5,4 +5,4 @@
 
 # [Sprint 3](https://github.com/ISIS3510-G12-Kotlin/Mobile-Activities/wiki/Sprint-3)
 
-# [Sprint 4](https://github.com/ISIS3510-G12-Kotlin/Mobile-Activities/wiki/SPRINT-4-%E2%80%90-POINT-3)
+# [Sprint 4](https://github.com/ISIS3510-G12-Kotlin/Mobile-Activities/wiki/Sprint-4)
