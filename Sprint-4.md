@@ -82,6 +82,9 @@ Optimized by checking if the value had actually changed before calling setText.
 # 7. Functionalities & Design details List
 ## a. All Features List
 Sprint 2
+- **Client Login:** Maintains session persistence, allowing users to stay logged in across sessions with minimal friction.
+- **Map Navigation:** Includes step-by-step directions or walking paths to guide users from their current location to any selected point on campus.
+- **University Building Detail:** Displays key information for each university building, including name, departments housed, operating hours, and services available.
 
 Sprint 3
 - **Interactive Campus Map:** The ExplorAndes app provides an interactive map that helps users navigate the Universidad de los Andes campus. 
@@ -89,10 +92,10 @@ Sprint 3
 - **Automatic Screen Brightness Adjustment:** The application adapts the screen brightness based on the ambient light detected by the device’s 
 
 Sprint 4
-- Supports filtering by date, category, and location to refine results.
-- Shows comprehensive information for each campus event, including title, description, time, location, and organizer.
-- Allow to save a history of events clicked by the user.
-- Lets students save events or campus locations to a favorites list for easy access.
+- **Filtering:** Supports filtering by date, category, and location to refine results.
+- **Event Detail:** Shows comprehensive information for each campus event, including title, description, time, location, and organizer.
+- **History of events:** Allow to save a history of events clicked by the user.
+- **Favorites:** Lets students save events or campus locations to a favorites list for easy access.
 
 ## b. BQs 
 Sprint 2
