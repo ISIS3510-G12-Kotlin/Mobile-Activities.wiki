@@ -84,9 +84,9 @@ Optimized by checking if the value had actually changed before calling setText.
 
 ## b. BQs 
 Sprint 2
-- What is the failure rate of the navigation system across different device types and operating systems?
-- What is the average recovery time when a navigation error occurs?
-- Which navigation difficulties or problems with current features do users report most frequently?
+- What are the most consulted university events within the application?
+- Which campus locations are searched for most frequently in the navigation feature?
+- What is the overall usage frequency of event and building information in the application?
 
 Sprint 3
 - What is the failure rate of the navigation system across different device types and operating systems?
