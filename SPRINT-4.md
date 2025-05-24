@@ -1,6 +1,6 @@
 #2. Value Proposition
 
-#3. Micro-Optimizations in ExplorAndes App
+##3. Micro-Optimizations in ExplorAndes App
 
 As part of improving performance and resource usage, we implemented two micro-optimization strategies: one targeting memory usage during image rendering, and another reducing CPU work during UI rendering. Each optimization follows this process:
 
